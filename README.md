@@ -103,10 +103,6 @@ The message contains multiple urgency keywords, so the rule-based priority estim
 - The app uses a hard-coded Flask secret key and enables debug mode when run directly. Both must be changed before deployment.
 - Add input validation, automated tests, configurable rules, persistent ticket storage, and a production deployment configuration before using this with real support data.
 
-## Screenshots
-
-Add a screenshot of the ticket submission form and the analysis result here.
-
 ## License
 
 No license file is currently included in this repository.
